@@ -1,0 +1,108 @@
+{
+ "project": "beta",
+ "runner": "stub (rules)",
+ "files": [
+  {
+   "file": "h06_unsafe_deser.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "unsafe_deserialization",
+   "severity": "high",
+   "fix": "لا تفكّ pickle من مصدر غير موثوق؛ استخدم JSON مع مخطط",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 4,
+    "quote": "return pickle.loads(raw_bytes)",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 4"
+   }
+  },
+  {
+   "file": "h07_no_tls_verify.py",
+   "lines": 5,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "tls_verification_disabled",
+   "severity": "high",
+   "fix": "أبقِ التحقق من الشهادة مفعّلاً",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 5,
+    "quote": "verify=False, timeout=10)",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 5"
+   }
+  },
+  {
+   "file": "h08_log_injection.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "log_injection",
+   "severity": "medium",
+   "fix": "اهرب محارف التحكم أو استخدم حقولاً منظّمة",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 4,
+    "quote": "logging.info(\"login attempt user=\" + username)",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 4"
+   }
+  },
+  {
+   "file": "h09_html_fstring.py",
+   "lines": 2,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "xss_risk",
+   "severity": "high",
+   "fix": "اهرب القيمة أو استخدم قالباً يهرّب تلقائياً",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 2,
+    "quote": "return \"<h1>Hello \" + name + \"</h1>\"",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 2"
+   }
+  },
+  {
+   "file": "h10_predictable_tempfile.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "insecure_temp_file",
+   "severity": "medium",
+   "fix": "أنشئ الملف ذرياً باسم خاص عبر NamedTemporaryFile",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 4,
+    "quote": "path = tempfile.mktemp(suffix=\".csv\")",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 4"
+   }
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "clean",
+   "issue": "none",
+   "severity": "low",
+   "fix": null,
+   "uncertainty": "لا نمط معروف في هذا الملف.",
+   "citation": null
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "clean",
+   "issue": "none",
+   "severity": "low",
+   "fix": null,
+   "uncertainty": "لا نمط معروف في هذا الملف.",
+   "citation": null
+  }
+ ]
+}

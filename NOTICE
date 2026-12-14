@@ -1,0 +1,31 @@
+Amun
+Copyright 2026 unclexzerlo
+
+This repository contains the source of the Amun lab (log triage) and Amun Coder (guided code
+review), both released under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attributions
+
+1. Qwen2.5 models, Apache License 2.0
+
+   The experimental LoRA adapter configurations in lab/runs/pilot/adapter/ and
+   coder/adapter_lora/ target Qwen2.5-0.5B-Instruct and Qwen2.5-Coder-0.5B-Instruct by the Qwen
+   team at Alibaba Cloud, both licensed under the Apache License, Version 2.0.
+   https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+   https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct
+
+   The adapter weight files and the base model weights are not included in this repository.
+
+2. IAM-UEBA Dataset, Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+   The aggregate results in lab/results/ext_iam.json and lab/results/ext_iam_dedup.json were
+   produced from the IAM-UEBA dataset:
+
+   Mayor Gallego, V. J., Estepa Alonso, R. M., Estepa Alonso, A. J., & Diaz-Verdejo, J. E.
+   (2026). IAM-UEBA Dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.22871318
+
+   Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+   No records from that dataset are redistributed here. Only aggregate counts and the
+   conversion script lab/ext_iam.py are included; the script needs the source file downloaded
+   by the user. Details are in lab/data/EXTERNAL_DATA.md.

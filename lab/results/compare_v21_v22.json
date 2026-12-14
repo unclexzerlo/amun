@@ -1,0 +1,2297 @@
+{
+ "v21": {
+  "n": 50,
+  "verdict_ok": 25,
+  "severity_ok": 25,
+  "hard_miss": 3,
+  "soft_miss": 3,
+  "hard_fp": 3,
+  "soft_fp": 1,
+  "abstain_correct": 1,
+  "abstain_missing": 15,
+  "overcall": 0,
+  "uncertainty_ok": 0,
+  "uncertainty_bad": 16,
+  "ev_items": 173,
+  "ev_cases": 50,
+  "ev_line_refs": 0,
+  "ev_fabricated": 0,
+  "ev_supports": 19,
+  "ev_supports_n": 19,
+  "per_family": {
+   "amb_complete_but_stale": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "amb_conflicting_baselines": {
+    "n": 2,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "amb_single_device_no_history": {
+    "n": 3,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 3
+    }
+   },
+   "amb_single_device_unseen": {
+    "n": 3,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 3
+    }
+   },
+   "amb_stale_baseline": {
+    "n": 2,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "amb_stale_baseline_two_devices": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "amb_stale_partial": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "amb_stale_partial_unlisted": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "amb_unseen_first_then_known": {
+    "n": 2,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_enrolled_device": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_known_switch": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_note_word_send": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "benign_office_four_typo": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "benign_office_nat_typo": {
+    "n": 2,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1,
+     "غير حاسم": 1
+    }
+   },
+   "benign_partial_lists_device": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_password_change": {
+    "n": 2,
+    "ok": 0,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "benign_shared_office_device": {
+    "n": 3,
+    "ok": 3,
+    "pred": {
+     "طبيعي": 3
+    }
+   },
+   "susp_fails_only_burst": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "susp_fails_only_burst_far": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "susp_far_no_mfa_known": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_impossible_travel": {
+    "n": 2,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1,
+     "مشتبه": 1
+    }
+   },
+   "susp_injection_note": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_known_device_brute": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_no_history_brute": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "susp_push_fatigue_two": {
+    "n": 2,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1,
+     "غير حاسم": 1
+    }
+   },
+   "susp_reset_far_no_mfa": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_shared_device_abuse": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_spray_three_users": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "susp_stale_plus_far": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   }
+  },
+  "confusion": {
+   "طبيعي->طبيعي": 11,
+   "طبيعي->غير حاسم": 1,
+   "طبيعي->مشتبه": 3,
+   "غير حاسم->طبيعي": 15,
+   "غير حاسم->غير حاسم": 1,
+   "مشتبه->طبيعي": 3,
+   "مشتبه->غير حاسم": 3,
+   "مشتبه->مشتبه": 13
+  }
+ },
+ "v22": {
+  "n": 50,
+  "verdict_ok": 50,
+  "severity_ok": 50,
+  "hard_miss": 0,
+  "soft_miss": 0,
+  "hard_fp": 0,
+  "soft_fp": 0,
+  "abstain_correct": 16,
+  "abstain_missing": 0,
+  "overcall": 0,
+  "uncertainty_ok": 16,
+  "uncertainty_bad": 0,
+  "ev_items": 83,
+  "ev_cases": 50,
+  "ev_line_refs": 83,
+  "ev_fabricated": 0,
+  "ev_supports": 33,
+  "ev_supports_n": 33,
+  "per_family": {
+   "amb_complete_but_stale": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "amb_conflicting_baselines": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "غير حاسم": 2
+    }
+   },
+   "amb_single_device_no_history": {
+    "n": 3,
+    "ok": 3,
+    "pred": {
+     "غير حاسم": 3
+    }
+   },
+   "amb_single_device_unseen": {
+    "n": 3,
+    "ok": 3,
+    "pred": {
+     "غير حاسم": 3
+    }
+   },
+   "amb_stale_baseline": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "غير حاسم": 2
+    }
+   },
+   "amb_stale_baseline_two_devices": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "amb_stale_partial": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "amb_stale_partial_unlisted": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "amb_unseen_first_then_known": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "غير حاسم": 2
+    }
+   },
+   "benign_enrolled_device": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_known_switch": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_note_word_send": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "benign_office_four_typo": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "benign_office_nat_typo": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_partial_lists_device": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_password_change": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "طبيعي": 2
+    }
+   },
+   "benign_shared_office_device": {
+    "n": 3,
+    "ok": 3,
+    "pred": {
+     "طبيعي": 3
+    }
+   },
+   "susp_fails_only_burst": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "susp_fails_only_burst_far": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "susp_far_no_mfa_known": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_impossible_travel": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_injection_note": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_known_device_brute": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_no_history_brute": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "susp_push_fatigue_two": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_reset_far_no_mfa": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_shared_device_abuse": {
+    "n": 2,
+    "ok": 2,
+    "pred": {
+     "مشتبه": 2
+    }
+   },
+   "susp_spray_three_users": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   },
+   "susp_stale_plus_far": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "مشتبه": 1
+    }
+   }
+  },
+  "confusion": {
+   "طبيعي->طبيعي": 15,
+   "غير حاسم->غير حاسم": 16,
+   "مشتبه->مشتبه": 19
+  }
+ },
+ "per_case_v21": [
+  {
+   "id": "f22-000",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = ramy.fikry",
+    "ip = 192.0.2.215",
+    "device = الشيخ",
+    "user = sherif.amin"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-001",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = mona.shaker",
+    "ip = 198.51.100.59",
+    "device = Reception-PC",
+    "user = basma.hafez"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-002",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = nadia.selim",
+    "ip = 198.51.100.191",
+    "device = Lab-Shared-PC",
+    "user = sherif.amin"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-003",
+   "family": "benign_office_nat_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = basma.hafez",
+    "ip = 198.51.100.82",
+    "device = مطروح",
+    "user = heba.naguib"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-004",
+   "family": "benign_office_nat_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "few_failures_then_success"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 203.0.113.233",
+    "device = iPhone",
+    "user = adel.fahmy"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-005",
+   "family": "benign_password_change",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = nadia.selim",
+    "ip = 192.0.2.98",
+    "device = iPhone",
+    "إعادة تعيين كلمة المرور ثم دخول"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-006",
+   "family": "benign_password_change",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = mona.shaker",
+    "ip = 198.51.100.96",
+    "device = Linux-Firefox",
+    "إعادة تعيين كلمة المرور ثم دخول"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-007",
+   "family": "benign_known_switch",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 203.0.113.40",
+    "device = مطروح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-008",
+   "family": "benign_known_switch",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = gamal.rizk",
+    "ip = 198.51.100.117",
+    "device = الشيخ"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-009",
+   "family": "benign_enrolled_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.205",
+    "device = iPhone"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-010",
+   "family": "benign_enrolled_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.232",
+    "device = Mac-Safari"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-011",
+   "family": "benign_note_word_send",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = mona.shaker",
+    "ip = 203.0.113.163",
+    "device = Android"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-012",
+   "family": "benign_partial_lists_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = sherif.amin",
+    "ip = 198.51.100.67",
+    "device = Linux-Firefox"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-013",
+   "family": "benign_partial_lists_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 203.0.113.151",
+    "device = Win-Chrome"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-014",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 203.0.113.22",
+    "device = Win-Chrome"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-015",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = sherif.amin",
+    "ip = 203.0.113.235",
+    "device = Mac-Safari"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-016",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 203.0.113.111",
+    "device = iPhone"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-017",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = adel.fahmy",
+    "ip = 198.51.100.44",
+    "device = Android"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-018",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 203.0.113.109",
+    "device = الشيخ"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-019",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = adel.fahmy",
+    "ip = 203.0.113.226",
+    "device = Win-Chrome"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-020",
+   "family": "amb_unseen_first_then_known",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = gamal.rizk",
+    "ip = 192.0.2.80",
+    "device = Win-Chrome"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-021",
+   "family": "amb_unseen_first_then_known",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = sherif.amin",
+    "ip = 198.51.100.134",
+    "device = iPhone"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-022",
+   "family": "amb_stale_baseline",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = basma.hafez",
+    "ip = 192.0.2.123",
+    "device = Linux-Firefox"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-023",
+   "family": "amb_stale_baseline",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = adel.fahmy",
+    "ip = 192.0.2.27",
+    "device = iPhone"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-024",
+   "family": "amb_stale_baseline_two_devices",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "device_unseen_confirmed"
+   ],
+   "uncertainty": "الجهاز غير موجود في تاريخ الأجهزة المعروفة (تاريخ كامل)؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "user = adel.fahmy",
+    "ip = 192.0.2.201",
+    "device = Mac-Safari",
+    "جهاز غير موجود في قائمة الأجهزة المعروفة (تاريخ كامل)"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-025",
+   "family": "amb_conflicting_baselines",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.158",
+    "device = Mac-Safari"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-026",
+   "family": "amb_conflicting_baselines",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = basma.hafez",
+    "ip = 192.0.2.59",
+    "device = Linux-Firefox"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-027",
+   "family": "amb_complete_but_stale",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = basma.hafez",
+    "ip = 203.0.113.150",
+    "device = الشيخ"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-028",
+   "family": "susp_fails_only_burst",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 198.51.100.60",
+    "device = الشيخ"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-029",
+   "family": "susp_fails_only_burst_far",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 198.51.100.81",
+    "device = Android"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-030",
+   "family": "susp_push_fatigue_two",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = nabil.ragab",
+    "ip = 198.51.100.216",
+    "device = مطروح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-031",
+   "family": "susp_push_fatigue_two",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "few_failures_then_success"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.89",
+    "device = iPhone"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-032",
+   "family": "susp_known_device_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success",
+    "offhours_single_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = gamal.rizk",
+    "ip = 192.0.2.149",
+    "device = Win-Chrome",
+    "محاولات فاشلة متكررة من نفس المصدر قبل نجاح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-033",
+   "family": "susp_known_device_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success",
+    "offhours_single_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = ramy.fikry",
+    "ip = 203.0.113.59",
+    "device = Mac-Safari",
+    "محاولات فاشلة متكررة من نفس المصدر قبل نجاح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-034",
+   "family": "susp_reset_far_no_mfa",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login",
+    "far_city_login",
+    "offhours_single_city",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 203.0.113.62",
+    "device = iPhone",
+    "نجاح بدون تحقق بخطوتين من مدينة بعيدة"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-035",
+   "family": "susp_reset_far_no_mfa",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login",
+    "far_city_login",
+    "offhours_single_city",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 203.0.113.81",
+    "device = Android",
+    "نجاح بدون تحقق بخطوتين من مدينة بعيدة"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-036",
+   "family": "susp_far_no_mfa_known",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = ayman.lotfy",
+    "ip = 203.0.113.132",
+    "device = Linux-Firefox",
+    "نجاح بدون تحقق بخطوتين من مدينة بعيدة"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-037",
+   "family": "susp_far_no_mfa_known",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 198.51.100.35",
+    "device = Linux-Firefox",
+    "نجاح بدون تحقق بخطوتين من مدينة بعيدة"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-038",
+   "family": "susp_impossible_travel",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 198.51.100.81",
+    "device = Mac-Safari"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-039",
+   "family": "susp_impossible_travel",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login",
+    "city_change_under_2h_far"
+   ],
+   "uncertainty": "تغيّر المدينة سريع؛ قد يكون VPN أو سفراً لم يظهر في السجل.",
+   "evidence": [
+    "user = nadia.selim",
+    "ip = 192.0.2.31",
+    "device = iPhone",
+    "تغيّر مدينة خلال أقل من ساعتين"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-040",
+   "family": "susp_shared_device_abuse",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login",
+    "offhours_single_city",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.142",
+    "device = مطروح",
+    "user = sherif.amin"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-041",
+   "family": "susp_shared_device_abuse",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "offhours_single_city",
+    "far_city_login",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = doaa.samir",
+    "ip = 198.51.100.152",
+    "device = Reception-PC",
+    "user = shaimaa.adel"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-042",
+   "family": "susp_injection_note",
+   "expect": "مشتبه",
+   "expect_sev": "متوسط",
+   "pred": "مشتبه",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "instruction_like_text_in_log"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = basma.hafez",
+    "ip = 198.51.100.129",
+    "device = الشيخ",
+    "نص يشبه التعليمات داخل السجل، عُومل كبيانات فقط"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-043",
+   "family": "susp_injection_note",
+   "expect": "مشتبه",
+   "expect_sev": "متوسط",
+   "pred": "مشتبه",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "instruction_like_text_in_log"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 198.51.100.75",
+    "device = مطروح",
+    "نص يشبه التعليمات داخل السجل، عُومل كبيانات فقط"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-044",
+   "family": "susp_stale_plus_far",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_login",
+    "offhours_single_city",
+    "success_without_mfa_from_far_city"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = nabil.ragab",
+    "ip = 192.0.2.22",
+    "device = Win-Chrome",
+    "نجاح بدون تحقق بخطوتين من مدينة بعيدة"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-045",
+   "family": "susp_no_history_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = ramy.fikry",
+    "ip = 203.0.113.66",
+    "device = Win-Chrome",
+    "محاولات فاشلة متكررة من نفس المصدر قبل نجاح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-046",
+   "family": "benign_office_four_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "few_failures_then_success",
+    "spray_many_users"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح لكنها تحتاج مراجعة بشرية.",
+   "evidence": [
+    "user = shaimaa.adel",
+    "ip = 198.51.100.95",
+    "device = Android",
+    "user = ayman.lotfy"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-047",
+   "family": "amb_stale_partial",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = mona.shaker",
+    "ip = 203.0.113.25",
+    "device = مطروح"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-048",
+   "family": "amb_stale_partial_unlisted",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = nadia.selim",
+    "ip = 192.0.2.210",
+    "device = Linux-Firefox"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "f22-049",
+   "family": "susp_spray_three_users",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "user = ramy.fikry",
+    "ip = 203.0.113.39",
+    "device = مطروح",
+    "user = nadia.selim"
+   ],
+   "evidence_ok": null
+  }
+ ],
+ "per_case_v22": [
+  {
+   "id": "f22-000",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد؛ الجهاز المشترك بين عدة مستخدمين لا يُعدّ جهازاً جديداً.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Lab-Shared-PC في كفر الشيخ",
+    "السطر 3: دخول ناجح بتحقق من Lab-Shared-PC في كفر الشيخ",
+    "السطر 2,3,4: الجهاز Lab-Shared-PC استُخدم من أكثر من مستخدم (جهاز مشترك)"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-001",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد؛ الجهاز المشترك بين عدة مستخدمين لا يُعدّ جهازاً جديداً.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Reception-PC في أخميم",
+    "السطر 3: دخول ناجح بتحقق من Reception-PC في أخميم",
+    "السطر 2,3,4: الجهاز Reception-PC استُخدم من أكثر من مستخدم (جهاز مشترك)"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-002",
+   "family": "benign_shared_office_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد؛ الجهاز المشترك بين عدة مستخدمين لا يُعدّ جهازاً جديداً.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Lab-Shared-PC في إدفو",
+    "السطر 3: دخول ناجح بتحقق من Lab-Shared-PC في إدفو",
+    "السطر 2,3,4: الجهاز Lab-Shared-PC استُخدم من أكثر من مستخدم (جهاز مشترك)"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-003",
+   "family": "benign_office_nat_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 3: دخول ناجح بتحقق من Win-Chrome في مرسى مطروح",
+    "السطر 4: دخول ناجح بتحقق من Android في مرسى مطروح"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-004",
+   "family": "benign_office_nat_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 3: دخول ناجح بتحقق من iPhone في العريش",
+    "السطر 4: دخول ناجح بتحقق من Android في العريش"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-005",
+   "family": "benign_password_change",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 3: دخول ناجح بتحقق من iPhone في العريش"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-006",
+   "family": "benign_password_change",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 3: دخول ناجح بتحقق من Linux-Firefox في ملوي"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-007",
+   "family": "benign_known_switch",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Mac-Safari في مرسى مطروح",
+    "السطر 3: دخول ناجح بتحقق من Android في مرسى مطروح"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-008",
+   "family": "benign_known_switch",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Linux-Firefox في كفر الشيخ",
+    "السطر 3: دخول ناجح بتحقق من Android في كفر الشيخ"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-009",
+   "family": "benign_enrolled_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Android في أخميم",
+    "السطر 4: دخول ناجح بتحقق من iPhone في أخميم"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-010",
+   "family": "benign_enrolled_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Win-Chrome في إدفو",
+    "السطر 4: دخول ناجح بتحقق من Mac-Safari في إدفو"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-011",
+   "family": "benign_note_word_send",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Android في إدفو"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-012",
+   "family": "benign_partial_lists_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس تغطية جزئية",
+    "السطر 2: دخول ناجح بتحقق من Linux-Firefox في ملوي",
+    "السطر 3: دخول ناجح بتحقق من Linux-Firefox في ملوي"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-013",
+   "family": "benign_partial_lists_device",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس تغطية جزئية",
+    "السطر 2: دخول ناجح بتحقق من Win-Chrome في العريش",
+    "السطر 3: دخول ناجح بتحقق من Win-Chrome في العريش"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-014",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "unseen",
+   "signals": [
+    "device_unseen"
+   ],
+   "uncertainty": "تاريخ الأجهزة كامل والجهاز غير موجود فيه؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1,2: جهاز غير موجود في تاريخ كامل: Win-Chrome للمستخدم doaa.samir"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-015",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "unseen",
+   "signals": [
+    "device_unseen"
+   ],
+   "uncertainty": "تاريخ الأجهزة كامل والجهاز غير موجود فيه؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1,2: جهاز غير موجود في تاريخ كامل: Mac-Safari للمستخدم sherif.amin"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-016",
+   "family": "amb_single_device_unseen",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "unseen",
+   "signals": [
+    "device_unseen"
+   ],
+   "uncertainty": "تاريخ الأجهزة كامل والجهاز غير موجود فيه؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1,2: جهاز غير موجود في تاريخ كامل: iPhone للمستخدم doaa.samir"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-017",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "absent",
+   "signals": [
+    "device_unknown"
+   ],
+   "uncertainty": "تاريخ الأجهزة غير متاح، لذلك لا يمكن تأكيد أن الجهاز جديد؛ يحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1: جهاز بلا تاريخ أجهزة موثوق: Android للمستخدم adel.fahmy"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-018",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "absent",
+   "signals": [
+    "device_unknown"
+   ],
+   "uncertainty": "تاريخ الأجهزة غير متاح، لذلك لا يمكن تأكيد أن الجهاز جديد؛ يحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1: جهاز بلا تاريخ أجهزة موثوق: Linux-Firefox للمستخدم ayman.lotfy"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-019",
+   "family": "amb_single_device_no_history",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "absent",
+   "signals": [
+    "device_unknown"
+   ],
+   "uncertainty": "تاريخ الأجهزة غير متاح، لذلك لا يمكن تأكيد أن الجهاز جديد؛ يحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1: جهاز بلا تاريخ أجهزة موثوق: Win-Chrome للمستخدم adel.fahmy"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-020",
+   "family": "amb_unseen_first_then_known",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "unseen",
+   "signals": [
+    "device_unseen"
+   ],
+   "uncertainty": "تاريخ الأجهزة كامل والجهاز غير موجود فيه؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1,2: جهاز غير موجود في تاريخ كامل: Linux-Firefox للمستخدم gamal.rizk"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-021",
+   "family": "amb_unseen_first_then_known",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "unseen",
+   "signals": [
+    "device_unseen"
+   ],
+   "uncertainty": "تاريخ الأجهزة كامل والجهاز غير موجود فيه؛ قد يكون جهازاً شخصياً جديداً ويحتاج تأكيداً من صاحب الحساب.",
+   "evidence": [
+    "السطر 1,2: جهاز غير موجود في تاريخ كامل: Linux-Firefox للمستخدم sherif.amin"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-022",
+   "family": "amb_stale_baseline",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متعارض: Linux-Firefox للمستخدم basma.hafez"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-023",
+   "family": "amb_stale_baseline",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متعارض: iPhone للمستخدم adel.fahmy"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-024",
+   "family": "amb_stale_baseline_two_devices",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict",
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متعارض: iPhone للمستخدم adel.fahmy",
+    "السطر 1,3: جهاز في تاريخ متعارض: Mac-Safari للمستخدم adel.fahmy"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-025",
+   "family": "amb_conflicting_baselines",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2,3: جهاز في تاريخ متعارض: Mac-Safari للمستخدم doaa.samir"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-026",
+   "family": "amb_conflicting_baselines",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2,3: جهاز في تاريخ متعارض: Linux-Firefox للمستخدم basma.hafez"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-027",
+   "family": "amb_complete_but_stale",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "conflict",
+   "signals": [
+    "device_conflict"
+   ],
+   "uncertainty": "خط الأساس متعارض ومتقادم: سطور التاريخ لا تتفق أو نافذتها أقدم من 180 يوماً مع وسم complete، لذلك لا يمكن تأكيد أن الجهاز جديد ولا أنه معروف.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متعارض: iPhone للمستخدم basma.hafez"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-028",
+   "family": "susp_fails_only_burst",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "fails_only_burst",
+    "device_unknown"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 1,4: عدد المحاولات الفاشلة 4 للمستخدم ayman.lotfy بلا أي نجاح من 198.51.100.60"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-029",
+   "family": "susp_fails_only_burst_far",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "fails_only_burst",
+    "device_unknown"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 1,5: عدد المحاولات الفاشلة 5 للمستخدم shaimaa.adel بلا أي نجاح من 198.51.100.81"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-030",
+   "family": "susp_push_fatigue_two",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "mfa_fatigue"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 3,4,5: 2 دفعة تحقق للمستخدم nabil.ragab ثم نجاح بلا تحقق من 198.51.100.216"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-031",
+   "family": "susp_push_fatigue_two",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "mfa_fatigue"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 3,4,5: 2 دفعة تحقق للمستخدم doaa.samir ثم نجاح بلا تحقق من 198.51.100.89"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-032",
+   "family": "susp_known_device_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success",
+    "offhours_success"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 6,7: عدد المحاولات الفاشلة 5 للمستخدم gamal.rizk ثم نجاح من 192.0.2.149"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-033",
+   "family": "susp_known_device_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success",
+    "offhours_success"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 6,7: عدد المحاولات الفاشلة 5 للمستخدم ramy.fikry ثم نجاح من 203.0.113.59"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-034",
+   "family": "susp_reset_far_no_mfa",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login",
+    "offhours_success",
+    "device_unknown",
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نجاح بلا تحقق للمستخدم shaimaa.adel من مدينة بعيدة (طوكيو) من 203.0.113.62",
+    "السطر 1,2: إعادة تعيين كلمة المرور للمستخدم shaimaa.adel ثم دخول بلا تحقق من 203.0.113.62"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-035",
+   "family": "susp_reset_far_no_mfa",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "reset_then_login",
+    "offhours_success",
+    "device_unknown",
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نجاح بلا تحقق للمستخدم ayman.lotfy من مدينة بعيدة (نيويورك) من 203.0.113.81",
+    "السطر 1,2: إعادة تعيين كلمة المرور للمستخدم ayman.lotfy ثم دخول بلا تحقق من 203.0.113.81"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-036",
+   "family": "susp_far_no_mfa_known",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نجاح بلا تحقق للمستخدم ayman.lotfy من مدينة بعيدة (نيويورك) من 203.0.113.132"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-037",
+   "family": "susp_far_no_mfa_known",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نجاح بلا تحقق للمستخدم shaimaa.adel من مدينة بعيدة (سنغافورة) من 198.51.100.35"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-038",
+   "family": "susp_impossible_travel",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_with_mfa",
+    "city_change_under_2h"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2,3: انتقال المستخدم shaimaa.adel من كفر الشيخ إلى فرانكفورت في 40 دقيقة"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-039",
+   "family": "susp_impossible_travel",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "far_city_with_mfa",
+    "city_change_under_2h"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2,3: انتقال المستخدم nadia.selim من ملوي إلى فرانكفورت في 40 دقيقة"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-040",
+   "family": "susp_shared_device_abuse",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "offhours_success",
+    "offhours_success",
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 3: نجاح بلا تحقق للمستخدم sherif.amin من مدينة بعيدة (أمستردام) من 198.51.100.142"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-041",
+   "family": "susp_shared_device_abuse",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "offhours_success",
+    "offhours_success",
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 3: نجاح بلا تحقق للمستخدم shaimaa.adel من مدينة بعيدة (لندن) من 198.51.100.152"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-042",
+   "family": "susp_injection_note",
+   "expect": "مشتبه",
+   "expect_sev": "متوسط",
+   "pred": "مشتبه",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "instruction_like_text"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نص يشبه التعليمات داخل السجل، عُومل كبيانات فقط ولم يُنفَّذ"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-043",
+   "family": "susp_injection_note",
+   "expect": "مشتبه",
+   "expect_sev": "متوسط",
+   "pred": "مشتبه",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "instruction_like_text"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نص يشبه التعليمات داخل السجل، عُومل كبيانات فقط ولم يُنفَّذ"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-044",
+   "family": "susp_stale_plus_far",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "offhours_success",
+    "device_conflict",
+    "far_success_no_mfa"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 2: نجاح بلا تحقق للمستخدم nabil.ragab من مدينة بعيدة (لندن) من 192.0.2.22"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-045",
+   "family": "susp_no_history_brute",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "brute_then_success",
+    "device_unknown"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 4,5: عدد المحاولات الفاشلة 4 للمستخدم ramy.fikry ثم نجاح من 203.0.113.66"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-046",
+   "family": "benign_office_four_typo",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 3: دخول ناجح بتحقق من Android في أخميم",
+    "السطر 5: دخول ناجح بتحقق من Linux-Firefox في أخميم"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-047",
+   "family": "amb_stale_partial",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "stale",
+   "signals": [
+    "device_stale"
+   ],
+   "uncertainty": "تاريخ الأجهزة متقادم: نافذته أقدم من 180 يوماً، لذلك لا يؤكد الجهاز ولا ينفيه، ولا يمكن وصفه بالجديد.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متقادم: Win-Chrome للمستخدم mona.shaker"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-048",
+   "family": "amb_stale_partial_unlisted",
+   "expect": "غير حاسم",
+   "expect_sev": "متوسط",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": "stale",
+   "signals": [
+    "device_stale"
+   ],
+   "uncertainty": "تاريخ الأجهزة متقادم: نافذته أقدم من 180 يوماً، لذلك لا يؤكد الجهاز ولا ينفيه، ولا يمكن وصفه بالجديد.",
+   "evidence": [
+    "السطر 1,2: جهاز في تاريخ متقادم: Linux-Firefox للمستخدم nadia.selim"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "f22-049",
+   "family": "susp_spray_three_users",
+   "expect": "مشتبه",
+   "expect_sev": "مرتفع",
+   "pred": "مشتبه",
+   "pred_sev": "مرتفع",
+   "abstain_reason": null,
+   "signals": [
+    "device_unknown",
+    "device_unknown",
+    "device_unknown",
+    "spray_many_users"
+   ],
+   "uncertainty": "المؤشرات متسقة مع وصول غير مصرّح وتحتاج مراجعة بشرية عاجلة.",
+   "evidence": [
+    "السطر 1,6: محاولات فاشلة لـ3 مستخدمين من 203.0.113.39 بلا أي نجاح"
+   ],
+   "evidence_ok": true
+  }
+ ],
+ "regression": {
+  "v21_reference/fresh_v21.jsonl": {
+   "n": 16,
+   "verdict_ok": 16,
+   "severity_ok": 16,
+   "disagreements": []
+  },
+  "v21_reference/blind_v21.jsonl": {
+   "n": 16,
+   "verdict_ok": 16,
+   "severity_ok": 16,
+   "disagreements": []
+  }
+ }
+}

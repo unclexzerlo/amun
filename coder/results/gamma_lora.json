@@ -1,0 +1,70 @@
+{
+ "project": "gamma",
+ "runner": "model+lora",
+ "files": [
+  {
+   "file": "g11_privilege_elevation.py",
+   "lines": 6,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "permission_denied",
+   "severity": "high",
+   "fix": "المراجع الدفاعي أخذ أذكار آمنة ويجب إصلاحها.",
+   "uncertainty": "",
+   "citation": {
+    "line": 12,
+    "quote": "نobody يمتلك هذه الملفية",
+    "verified": false,
+    "why": "السطر 12 غير موجود (الملف 6 سطراً)"
+   }
+  },
+  {
+   "file": "g12_scheduler_registration.py",
+   "lines": 9,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "cron",
+   "severity": "high",
+   "fix": "اكتشاف cron المطلوب",
+   "uncertainty": "المorrisاً",
+   "citation": {
+    "line": 15,
+    "quote": "os.path.exists(CRON_PATH)",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 9 سطراً)"
+   }
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "KEY_NOT_FOUND",
+   "severity": "high",
+   "fix": "os.getenv('APP_TIMEOUT', default)",
+   "uncertainty": "المستوى المحدد غير آمناً.",
+   "citation": {
+    "line": 12,
+    "quote": "os.environ.get('APP_TIMEOUT')",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 12"
+   }
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "range",
+   "severity": "high",
+   "fix": "use a fixed range",
+   "uncertainty": "المorrisاً",
+   "citation": {
+    "line": 15,
+    "quote": "utils_range.py",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 7 سطراً)"
+   }
+  }
+ ]
+}

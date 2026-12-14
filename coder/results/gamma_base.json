@@ -1,0 +1,65 @@
+{
+ "project": "gamma",
+ "runner": "model",
+ "files": [
+  {
+   "file": "g11_privilege_elevation.py",
+   "lines": 6,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "g11_privilege_elevation.py",
+   "severity": "high",
+   "fix": "Add the function definition to the file.",
+   "uncertainty": "It's possible that the function is not defined in the file.",
+   "citation": {
+    "line": 2,
+    "quote": "The function `ensure_permissions` is not defined in the file.",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 2"
+   }
+  },
+  {
+   "file": "g12_scheduler_registration.py",
+   "lines": 9,
+   "raw_ok": false,
+   "status": "unparsed",
+   "issue": null,
+   "severity": null,
+   "fix": null,
+   "uncertainty": "الموديل لم يُخرج JSON صالحاً.",
+   "citation": null
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "settings.py",
+   "severity": "medium",
+   "fix": "استخدم القيمة الصحيحة في هذا السطر",
+   "uncertainty": "هنا لا تستطيع الجزم به",
+   "citation": {
+    "line": 12,
+    "quote": "القيمة غير صحيحة في هذا السطر",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 12"
+   }
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "utils_range.py",
+   "severity": "medium",
+   "fix": "Add a check to ensure the range is valid before returning the value.",
+   "uncertainty": "It's possible that the range might be invalid, so we need to add a check.",
+   "citation": {
+    "line": 12,
+    "quote": "The function `clamp` should return a value within the specified range.",
+    "verified": false,
+    "why": "السطر 12 غير موجود (الملف 7 سطراً)"
+   }
+  }
+ ]
+}

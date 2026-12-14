@@ -1,0 +1,120 @@
+{
+ "source": {
+  "name": "IAM-UEBA",
+  "doi": "10.5281/zenodo.22871318",
+  "license": "CC BY 4.0",
+  "labels": "none",
+  "file": "prefix.csv",
+  "note": "IP tokens mapped to RFC 5737 documentation addresses; no real address implied"
+ },
+ "results": {
+  "user_day": {
+   "v2.1": {
+    "n": 400,
+    "verdicts": {
+     "طبيعي": 389,
+     "غير حاسم": 10,
+     "مشتبه": 1
+    },
+    "signals": {
+     "device_unseen_confirmed": 1,
+     "city_change_under_2h_local": 8,
+     "few_failures_then_success": 2,
+     "offhours_single_city": 1,
+     "brute_then_success": 1
+    },
+    "by_fail_event": {
+     "no_fail_event": {
+      "طبيعي": 385,
+      "غير حاسم": 8
+     },
+     "has_fail_event": {
+      "غير حاسم": 2,
+      "مشتبه": 1,
+      "طبيعي": 4
+     }
+    }
+   },
+   "v2.2": {
+    "n": 400,
+    "verdicts": {
+     "طبيعي": 387,
+     "غير حاسم": 11,
+     "مشتبه": 2
+    },
+    "signals": {
+     "device_unseen": 7,
+     "city_change_under_2h_local": 2,
+     "two_failures_then_success": 1,
+     "offhours_success": 2,
+     "brute_then_success": 1,
+     "fails_only_burst": 1
+    },
+    "by_fail_event": {
+     "no_fail_event": {
+      "طبيعي": 383,
+      "غير حاسم": 10
+     },
+     "has_fail_event": {
+      "غير حاسم": 1,
+      "طبيعي": 4,
+      "مشتبه": 2
+     }
+    },
+    "evidence_check_ok": "400/400"
+   }
+  },
+  "ip_hour": {
+   "v2.1": {
+    "n": 300,
+    "verdicts": {
+     "طبيعي": 210,
+     "مشتبه": 31,
+     "غير حاسم": 59
+    },
+    "signals": {
+     "spray_many_users": 20,
+     "few_failures_then_success": 60,
+     "reset_then_login": 3,
+     "brute_then_success": 8
+    },
+    "by_fail_event": {
+     "has_fail_event": {
+      "طبيعي": 103,
+      "مشتبه": 28,
+      "غير حاسم": 59
+     },
+     "no_fail_event": {
+      "طبيعي": 107,
+      "مشتبه": 3
+     }
+    }
+   },
+   "v2.2": {
+    "n": 300,
+    "verdicts": {
+     "طبيعي": 243,
+     "مشتبه": 32,
+     "غير حاسم": 25
+    },
+    "signals": {
+     "fails_only_burst": 26,
+     "two_failures_then_success": 25,
+     "brute_then_success": 6,
+     "spray_many_users": 1
+    },
+    "by_fail_event": {
+     "has_fail_event": {
+      "طبيعي": 133,
+      "مشتبه": 32,
+      "غير حاسم": 25
+     },
+     "no_fail_event": {
+      "طبيعي": 110
+     }
+    },
+    "evidence_check_ok": "300/300"
+   }
+  }
+ }
+}

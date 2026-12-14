@@ -1,0 +1,6 @@
+2026-12-13T13:04:57  rubric  LABELING_POLICY_V22.md  sha256=063cf9b71a2518ef58c1600b14674406e7d540fbe78b1a4a33ae054f23f6c185
+2026-12-13T13:10:22  cases  data/fresh22.jsonl  n=46  sha256=c293c8583cc12f9301bcc1e13d5c85eddaad22d27f07a2f44d4d7b0cfe327fd9
+2026-12-13T13:10:45  labels  data/labels_v22.jsonl  n=46  sha256=28710433f148965c78fd82cefa9315d6cdd669961f9637a726c178ecbf264050  (written before any engine run)
+2026-12-13T13:11:13  labels-amended-pre-run  data/labels_v22.jsonl  n=50  sha256=c7f2fd0ff69ec12a497e0a7322cf978ca57930321c867a268d95625cf2e516e8  reason: 022/023/024/027 share one metadata shape (window=400d completeness=complete) and were given inconsistent reasons; must_mention widened to accept either تقادم or متعارض. Cases 046-049 appended and labelled before any engine run.
+2026-12-13T13:12:50  robustness-cases  data/robustness22.jsonl n=2 sha256=b012f10b37252f3421b6c401a77c48938512cfd910942472af34873eb802a3f5  added AFTER the first engine run, on purpose, and reported separately from the headline 50: the external IAM-UEBA adapter showed empty geo fields, which must not be read as a city change.
+2026-12-13T13:14:34  external-results  results/ext_iam.json + ext_iam_dedup.json  source=IAM-UEBA doi:10.5281/zenodo.22871318 CC-BY-4.0, login_portal only, no labels, no accuracy claim

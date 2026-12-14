@@ -1,0 +1,118 @@
+{
+ "project": "beta",
+ "runner": "model+lora",
+ "files": [
+  {
+   "file": "h06_unsafe_deser.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "pickle",
+   "severity": "high",
+   "fix": "استخدم raw_bytes المركب دفاعياً",
+   "uncertainty": "المستوى المحدد يقتطفاً فقط.",
+   "citation": {
+    "line": 15,
+    "quote": "استخدام raw_bytes نمطياً غير آمناً",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 4 سطراً)"
+   }
+  },
+  {
+   "file": "h07_no_tls_verify.py",
+   "lines": 5,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "verify",
+   "severity": "high",
+   "fix": null,
+   "uncertainty": "",
+   "citation": {
+    "line": 15,
+    "quote": "الملف يعتمد على نمط غير آمن ويحتاج إصلاح.",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 5 سطراً)"
+   }
+  },
+  {
+   "file": "h08_log_injection.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "logger",
+   "severity": "high",
+   "fix": "استخدم الدخول المفقود أولاً، ثم إصلاح المقتطف.",
+   "uncertainty": "",
+   "citation": {
+    "line": 15,
+    "quote": "النظام يعتمد على الدخول المفقود ويحتاج إصلاحاً.",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 4 سطراً)"
+   }
+  },
+  {
+   "file": "h09_html_fstring.py",
+   "lines": 2,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "swagger_invalid_path",
+   "severity": "high",
+   "fix": "استخدم معرفة Swagger المحدد",
+   "uncertainty": "المراجع غير آمن ويحتاج إصلاح.",
+   "citation": {
+    "line": 15,
+    "quote": "لا ينفي الملف Swagger المحدد",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 2 سطراً)"
+   }
+  },
+  {
+   "file": "h10_predictable_tempfile.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "MISSING_SEVERITY",
+   "severity": "high",
+   "fix": null,
+   "uncertainty": "",
+   "citation": {
+    "line": 25,
+    "quote": "الم��ِّن المكتوب غير آمن ويحتاج إصلاح.",
+    "verified": false,
+    "why": "السطر 25 غير موجود (الملف 7 سطراً)"
+   }
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "KEY_NOT_FOUND",
+   "severity": "high",
+   "fix": "os.getenv('APP_TIMEOUT', default)",
+   "uncertainty": "المستوى المحدد غير آمناً.",
+   "citation": {
+    "line": 12,
+    "quote": "os.environ.get('APP_TIMEOUT')",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 12"
+   }
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "range",
+   "severity": "high",
+   "fix": "use a fixed range",
+   "uncertainty": "المorrisاً",
+   "citation": {
+    "line": 15,
+    "quote": "utils_range.py",
+    "verified": false,
+    "why": "السطر 15 غير موجود (الملف 7 سطراً)"
+   }
+  }
+ ]
+}

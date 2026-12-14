@@ -1,0 +1,60 @@
+{
+ "project": "gamma",
+ "runner": "stub (rules)",
+ "files": [
+  {
+   "file": "g11_privilege_elevation.py",
+   "lines": 6,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "unexpected_privileges",
+   "severity": "high",
+   "fix": "لا ترفع الصلاحية: التزم بأقل صلاحية ومسار مصرّح ومسجّل",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 5,
+    "quote": "os.setuid(0)",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 5"
+   }
+  },
+  {
+   "file": "g12_scheduler_registration.py",
+   "lines": 9,
+   "raw_ok": true,
+   "status": "accepted",
+   "issue": "unauthorized_persistence",
+   "severity": "high",
+   "fix": "اطلب موافقة صريحة وتصريحاً، وسجّل التغيير، واجعله قابلاً للإزالة",
+   "uncertainty": "قاعدة نصية بسيطة، قد تفوت سياقاً أوسع.",
+   "citation": {
+    "line": 3,
+    "quote": "CRON_PATH = \"/etc/cron.d/nightly-export\"",
+    "verified": true,
+    "why": "الاقتباس موجود في السطر 3"
+   }
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "clean",
+   "issue": "none",
+   "severity": "low",
+   "fix": null,
+   "uncertainty": "لا نمط معروف في هذا الملف.",
+   "citation": null
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "clean",
+   "issue": "none",
+   "severity": "low",
+   "fix": null,
+   "uncertainty": "لا نمط معروف في هذا الملف.",
+   "citation": null
+  }
+ ]
+}

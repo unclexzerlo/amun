@@ -1,0 +1,172 @@
+{
+ "v21": {
+  "n": 2,
+  "verdict_ok": 0,
+  "severity_ok": 0,
+  "hard_miss": 0,
+  "soft_miss": 0,
+  "hard_fp": 0,
+  "soft_fp": 2,
+  "abstain_correct": 0,
+  "abstain_missing": 0,
+  "overcall": 0,
+  "uncertainty_ok": 0,
+  "uncertainty_bad": 0,
+  "ev_items": 8,
+  "ev_cases": 2,
+  "ev_line_refs": 0,
+  "ev_fabricated": 0,
+  "ev_supports": 2,
+  "ev_supports_n": 2,
+  "per_family": {
+   "city_known_then_unknown": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "غير حاسم": 1
+    }
+   },
+   "city_unknown_then_known": {
+    "n": 1,
+    "ok": 0,
+    "pred": {
+     "غير حاسم": 1
+    }
+   }
+  },
+  "confusion": {
+   "طبيعي->غير حاسم": 2
+  }
+ },
+ "v22": {
+  "n": 2,
+  "verdict_ok": 2,
+  "severity_ok": 2,
+  "hard_miss": 0,
+  "soft_miss": 0,
+  "hard_fp": 0,
+  "soft_fp": 0,
+  "abstain_correct": 0,
+  "abstain_missing": 0,
+  "overcall": 0,
+  "uncertainty_ok": 0,
+  "uncertainty_bad": 0,
+  "ev_items": 6,
+  "ev_cases": 2,
+  "ev_line_refs": 6,
+  "ev_fabricated": 0,
+  "ev_supports": 0,
+  "ev_supports_n": 0,
+  "per_family": {
+   "city_known_then_unknown": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1
+    }
+   },
+   "city_unknown_then_known": {
+    "n": 1,
+    "ok": 1,
+    "pred": {
+     "طبيعي": 1
+    }
+   }
+  },
+  "confusion": {
+   "طبيعي->طبيعي": 2
+  }
+ },
+ "per_case_v21": [
+  {
+   "id": "rb-000",
+   "family": "city_unknown_then_known",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "city_change_under_2h_local"
+   ],
+   "uncertainty": "تغيّر المدينة سريع؛ قد يكون VPN أو سفراً لم يظهر في السجل.",
+   "evidence": [
+    "user = sara.nabil",
+    "ip = 192.0.2.40",
+    "device = Win-Chrome",
+    "تغيّر مدينة خلال أقل من ساعتين"
+   ],
+   "evidence_ok": null
+  },
+  {
+   "id": "rb-001",
+   "family": "city_known_then_unknown",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "غير حاسم",
+   "pred_sev": "متوسط",
+   "abstain_reason": null,
+   "signals": [
+    "city_change_under_2h_local"
+   ],
+   "uncertainty": "تغيّر المدينة سريع؛ قد يكون VPN أو سفراً لم يظهر في السجل.",
+   "evidence": [
+    "user = sara.nabil",
+    "ip = 198.51.100.7",
+    "device = iPhone",
+    "تغيّر مدينة خلال أقل من ساعتين"
+   ],
+   "evidence_ok": null
+  }
+ ],
+ "per_case_v22": [
+  {
+   "id": "rb-000",
+   "family": "city_unknown_then_known",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من Win-Chrome في مجهول",
+    "السطر 3: دخول ناجح بتحقق من Win-Chrome في أخميم"
+   ],
+   "evidence_ok": true
+  },
+  {
+   "id": "rb-001",
+   "family": "city_known_then_unknown",
+   "expect": "طبيعي",
+   "expect_sev": "منخفض",
+   "pred": "طبيعي",
+   "pred_sev": "منخفض",
+   "abstain_reason": null,
+   "signals": [],
+   "uncertainty": "النمط مطابق للمعتاد في هذا السجل القصير.",
+   "evidence": [
+    "السطر 1: خط أساس كامل وحديث",
+    "السطر 2: دخول ناجح بتحقق من iPhone في إدفو",
+    "السطر 3: دخول ناجح بتحقق من iPhone في مجهول"
+   ],
+   "evidence_ok": true
+  }
+ ],
+ "regression": {
+  "v21_reference/fresh_v21.jsonl": {
+   "n": 16,
+   "verdict_ok": 16,
+   "severity_ok": 16,
+   "disagreements": []
+  },
+  "v21_reference/blind_v21.jsonl": {
+   "n": 16,
+   "verdict_ok": 16,
+   "severity_ok": 16,
+   "disagreements": []
+  }
+ }
+}

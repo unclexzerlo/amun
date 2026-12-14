@@ -1,0 +1,102 @@
+{
+ "source": {
+  "name": "IAM-UEBA",
+  "doi": "10.5281/zenodo.22871318",
+  "license": "CC BY 4.0",
+  "labels": "none",
+  "file": "prefix.csv",
+  "note": "IP tokens mapped to RFC 5737 documentation addresses; no real address implied"
+ },
+ "results": {
+  "user_day": {
+   "v2.1": {
+    "n": 400,
+    "verdicts": {
+     "طبيعي": 390,
+     "غير حاسم": 10
+    },
+    "signals": {
+     "device_unseen_confirmed": 1,
+     "city_change_under_2h_local": 7,
+     "few_failures_then_success": 3,
+     "offhours_single_city": 1
+    },
+    "by_fail_event": {
+     "no_fail_event": {
+      "طبيعي": 388,
+      "غير حاسم": 7
+     },
+     "has_fail_event": {
+      "غير حاسم": 3,
+      "طبيعي": 2
+     }
+    }
+   },
+   "v2.2": {
+    "n": 400,
+    "verdicts": {
+     "طبيعي": 389,
+     "غير حاسم": 11
+    },
+    "signals": {
+     "device_unseen": 7,
+     "city_change_under_2h_local": 2,
+     "offhours_success": 2
+    },
+    "by_fail_event": {
+     "no_fail_event": {
+      "طبيعي": 385,
+      "غير حاسم": 10
+     },
+     "has_fail_event": {
+      "طبيعي": 4,
+      "غير حاسم": 1
+     }
+    },
+    "evidence_check_ok": "400/400"
+   }
+  },
+  "ip_hour": {
+   "v2.1": {
+    "n": 300,
+    "verdicts": {
+     "طبيعي": 226,
+     "مشتبه": 6,
+     "غير حاسم": 68
+    },
+    "signals": {
+     "reset_then_login": 5,
+     "few_failures_then_success": 68,
+     "spray_many_users": 1
+    },
+    "by_fail_event": {
+     "has_fail_event": {
+      "طبيعي": 61,
+      "غير حاسم": 68,
+      "مشتبه": 1
+     },
+     "no_fail_event": {
+      "طبيعي": 165,
+      "مشتبه": 5
+     }
+    }
+   },
+   "v2.2": {
+    "n": 300,
+    "verdicts": {
+     "طبيعي": 300
+    },
+    "signals": {},
+    "by_fail_event": {
+     "has_fail_event": {
+      "طبيعي": 130
+     },
+     "no_fail_event": {
+      "طبيعي": 170
+     }
+    },
+    "evidence_check_ok": "300/300"
+   }
+  }
+ }
+}

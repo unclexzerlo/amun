@@ -1,0 +1,2 @@
+{"id": "rb-000", "family": "city_unknown_then_known", "log": "history known_devices=Win-Chrome window=90d completeness=complete\n2026-03-02 09:00 sara.nabil 192.0.2.40 مجهول Win-Chrome login_ok mfa=1\n2026-03-02 09:40 sara.nabil 192.0.2.41 أخميم Win-Chrome login_ok mfa=1"}
+{"id": "rb-001", "family": "city_known_then_unknown", "log": "history known_devices=iPhone window=90d completeness=complete\n2026-03-03 10:00 sara.nabil 198.51.100.7 إدفو iPhone login_ok mfa=1\n2026-03-03 10:30 sara.nabil 198.51.100.8 مجهول iPhone login_ok mfa=1"}

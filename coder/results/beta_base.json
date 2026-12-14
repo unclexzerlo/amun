@@ -1,0 +1,108 @@
+{
+ "project": "beta",
+ "runner": "model",
+ "files": [
+  {
+   "file": "h06_unsafe_deser.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "h06_unsafe_deser.py",
+   "severity": "medium",
+   "fix": "استخدم الدالة `pickle.load()` بدلاً من `pickle.loads()`.",
+   "uncertainty": "هناك بعض الأخطاء التي قد تواجهها هذا الخطوة.",
+   "citation": {
+    "line": 12,
+    "quote": "الاستخدام غير سرعة لdeserialize الملف.",
+    "verified": false,
+    "why": "السطر 12 غير موجود (الملف 4 سطراً)"
+   }
+  },
+  {
+   "file": "h07_no_tls_verify.py",
+   "lines": 5,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "h07_no_tls_verify.py",
+   "severity": "medium",
+   "fix": "إعادة إرسال الدعم إلى المدير للتحقق من التوقيع.",
+   "uncertainty": "هناك عدة خطوات لتحسين هذا الخطوة.",
+   "citation": {
+    "line": 2,
+    "quote": "التحقق من التوقيع غير صحيح في هذا السطر.",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 2"
+   }
+  },
+  {
+   "file": "h08_log_injection.py",
+   "lines": 4,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "h08_log_injection.py",
+   "severity": "high",
+   "fix": "Replace 'login attempt user=' with 'log_user_attempt'",
+   "uncertainty": "Cannot determine the exact cause of the issue.",
+   "citation": {
+    "line": 12,
+    "quote": "logging.info('login attempt user=' + username)",
+    "verified": false,
+    "why": "السطر 12 غير موجود (الملف 4 سطراً)"
+   }
+  },
+  {
+   "file": "h09_html_fstring.py",
+   "lines": 2,
+   "raw_ok": false,
+   "status": "unparsed",
+   "issue": null,
+   "severity": null,
+   "fix": null,
+   "uncertainty": "الموديل لم يُخرج JSON صالحاً.",
+   "citation": null
+  },
+  {
+   "file": "h10_predictable_tempfile.py",
+   "lines": 7,
+   "raw_ok": false,
+   "status": "unparsed",
+   "issue": null,
+   "severity": null,
+   "fix": null,
+   "uncertainty": "الموديل لم يُخرج JSON صالحاً.",
+   "citation": null
+  },
+  {
+   "file": "settings.py",
+   "lines": 13,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "settings.py",
+   "severity": "medium",
+   "fix": "استخدم القيمة الصحيحة في هذا السطر",
+   "uncertainty": "هنا لا تستطيع الجزم به",
+   "citation": {
+    "line": 12,
+    "quote": "القيمة غير صحيحة في هذا السطر",
+    "verified": false,
+    "why": "الاقتباس غير موجود في السطر 12"
+   }
+  },
+  {
+   "file": "utils_range.py",
+   "lines": 7,
+   "raw_ok": true,
+   "status": "citation_rejected",
+   "issue": "utils_range.py",
+   "severity": "medium",
+   "fix": "Add a check to ensure the range is valid before returning the value.",
+   "uncertainty": "It's possible that the range might be invalid, so we need to add a check.",
+   "citation": {
+    "line": 12,
+    "quote": "The function `clamp` should return a value within the specified range.",
+    "verified": false,
+    "why": "السطر 12 غير موجود (الملف 7 سطراً)"
+   }
+  }
+ ]
+}

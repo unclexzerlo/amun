@@ -1,0 +1,5 @@
+*.safetensors
+__pycache__/
+*.pyc
+model/
+.ipynb_checkpoints/
